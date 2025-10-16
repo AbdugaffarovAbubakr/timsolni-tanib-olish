@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Obyekt Tasniflash Dasturi</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>🔍 Obyekt Sinfini Aniqlash</h1>
+    <p>6 ta belgini (0 yoki 1) kiriting. Tizim obyekt qaysi sinfga yaqinligini hisoblab beradi.</p>
+
+    <form id="objectForm">
+      <div class="inputs">
+        <input type="number" min="0" max="1" placeholder="X1" required />
+        <input type="number" min="0" max="1" placeholder="X2" required />
+        <input type="number" min="0" max="1" placeholder="X3" required />
+        <input type="number" min="0" max="1" placeholder="X4" required />
+        <input type="number" min="0" max="1" placeholder="X5" required />
+        <input type="number" min="0" max="1" placeholder="X6" required />
+      </div>
+      <button type="submit">Hisoblash</button>
+    </form>
+
+    <div id="resultBox" class="result">
+      <h2>Natija:</h2>
+      <p id="resultText">Hech narsa kiritilmagan.</p>
+    </div>
+
+    <div class="chart-wrapper">
+      <canvas id="chart"></canvas>
+    </div>
+
+    <div class="table-wrapper">
+      <table id="similarityTable" class="hidden">
+        <thead>
+          <tr>
+            <th>#</th>
+            <th>Obyekt</th>
+            <th>Sinf</th>
+            <th>O‘xshashlik (%)</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </div>
+  </div>
+
+  <footer>
+    <p>
+      👨‍💻 Dastur muallifi: Abdugaffarov Abubakr —
+      <a class="telegram-link" href="https://t.me/AbdugaffarovAbubakr" target="_blank" rel="noopener noreferrer">
+        <svg viewBox="0 0 240 240" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" width="20" height="20" fill="none" focusable="false">
+          <circle cx="120" cy="120" r="120" fill="#37aee2"/>
+          <path d="M47.6 120.6L187.3 71.4c6.6-2.3 9.9 2.1 7.2 6.1l-46 82.1c-2.9 5.2-0.2 9.2 5.5 7.8 40.1-10.9 47.2-14-9.9 14.9-3.4 1.5-6.6 1.5-9.6-0.1L47.6 145.7c-6.1-2.5-6.1-6.3 0-25.1z" fill="#fff"/>
+        </svg>
+        <span class="telegram-text">@AbdugaffarovAbubakr</span>
+      </a>
+    </p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
